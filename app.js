@@ -2,7 +2,7 @@ const q=s=>document.querySelector(s)
 if(q('section input'))q('section input').oninput=e=>{
 let n=0
 for(const el of document.querySelectorAll('.grid a')){
-el.hidden=!el.innerText.toLowerCase().includes(e.target.value.trim().toLowerCase())
+el.hidden=!(el.textContent+' '+(el.dataset.alias||'')).toLowerCase().includes(e.target.value.trim().toLowerCase())
 if(!el.hidden)n++
 }
 q('#none').hidden=n>0
