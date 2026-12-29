@@ -1,0 +1,16 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mbps 怎么换算下载时间？ · judystop 网络笔记</title><meta name="description" content="输入剩余文件大小与速率，估算还需要多少分钟。"><link rel="canonical" href="https://judystop.github.io/Connectigo-nodes/download.html"><link rel="icon" href="avatar.png"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head><body><header><a href="index.html"><img width="38" height="38" src="avatar.png" alt="">judystop　网络笔记</a><a href="about.html">关于本站</a></header><main><div class="layout"><aside><strong>指南目录</strong><a href="windows.html">1　Windows · Clash Verge Rev</a><a href="mac.html">2　macOS · Clash Verge Rev</a><a href="android.html">3　Android · FlClash</a><a href="ios.html">4　iPhone / iPad · Stash</a><a href="linux.html">5　Linux · Clash Verge Rev</a><a href="registration.html">6　注册页还是订阅地址？</a><a href="update.html">7　订阅更新失败怎么办？</a><a href="empty.html">8　更新成功，为什么没有节点？</a><a href="feedback.html">9　怎样安全地反馈问题？</a><a href="usage.html">10　累计流量怎么计算？</a><a aria-current="page" href="download.html">11　Mbps 怎么换算下载时间？</a><a href="about.html">12　关于这份指南</a></aside><article><a href="index.html">← 全部指南</a>　 /　 11<h1>40 Mbps 下载 1.5 GB 要多久？</h1>
+<p>按十进制，1 GB 等于 1000 MB。若文件持续以 40 Mbps 的实际速率传输，下载 1.5 GB 约需 <strong>5 分钟</strong>。这是算例，未测量任何服务的性能。</p>
+<h2 id="step1">从 5 分钟算到剩余 3 分钟</h2>
+<ol>
+<li>换算速率。1 字节等于 8 比特，40 Mbps ÷ 8 = 5 MB/s。显示 MB/s 时无需再除以 8。</li>
+<li>计算完整文件。1500 MB ÷ 5 MB/s = 300 秒。</li>
+<li>若已完成 600 MB，剩余 900 MB ÷ 5 MB/s = 180 秒。</li>
+</ol>
+<h2 id="step2">用进度复核</h2>
+<p>如果接下来 30 秒进度从 600 MB 增至 720 MB，这段平均速率是 4 MB/s。此刻剩余 780 MB，预计还需 195 秒。别把刚过去的 30 秒再加进去。</p>
+<div class="calc"><label>剩余大小 MB<input id="a" type="number" min="0" step="any" value="900"></label><label>实际速率 Mbps<input id="b" type="number" min="0" step="any" value="40"></label><output aria-live="polite"></output></div>
+
+<p><strong>为什么估计会跳动？</strong> 速率随时间变化。用最近一段稳定进度重算；若下载暂停，暂时无法估算。</p>
+<p><strong>显示 MiB 怎么办？</strong> 剩余大小用 MiB，速率用 MiB/s，同单位相除即可得到秒数。1 GiB 等于 1024 MiB。本页计算器采用十进制单位。</p>
+<p>需要核对消耗了多少流量？看<a href="usage.html">累计读数计算</a>。</p>
+<hr><a href="about.html">延伸阅读 · 关于这份指南 →</a></article><nav><strong>本页目录</strong><a href="#step1">1　从 5 分钟算到剩余 3 分钟</a><a href="#step2">2　用进度复核</a></nav></div></main><footer>judystop　/　个人维护 · 非官方文档　　<a href="index.html">全部指南 ↑</a></footer></body></html>

@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Linux · Clash Verge Rev · judystop 网络笔记</title><meta name="description" content="在 Debian、Ubuntu 和 Fedora 桌面选择安装包，验证浏览器连接。"><link rel="canonical" href="https://judystop.github.io/Connectigo-nodes/linux.html"><link rel="icon" href="avatar.png"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head><body><header><a href="index.html"><img width="38" height="38" src="avatar.png" alt="">judystop　网络笔记</a><a href="about.html">关于本站</a></header><main><div class="layout"><aside><strong>指南目录</strong><a href="windows.html">1　Windows · Clash Verge Rev</a><a href="mac.html">2　macOS · Clash Verge Rev</a><a href="android.html">3　Android · FlClash</a><a href="ios.html">4　iPhone / iPad · Stash</a><a aria-current="page" href="linux.html">5　Linux · Clash Verge Rev</a><a href="registration.html">6　注册页还是订阅地址？</a><a href="update.html">7　订阅更新失败怎么办？</a><a href="empty.html">8　更新成功，为什么没有节点？</a><a href="feedback.html">9　怎样安全地反馈问题？</a><a href="usage.html">10　累计流量怎么计算？</a><a href="download.html">11　Mbps 怎么换算下载时间？</a><a href="about.html">12　关于这份指南</a></aside><article><a href="index.html">← 全部指南</a>　 /　 05<h1>Linux 桌面安装 Clash Verge Rev</h1><div class="flow">安装客户端　→　导入配置　→　验证连接</div>
+<p>这里以有图形桌面的 Ubuntu、Debian 和 Fedora 为例。无桌面的服务器不适用。</p>
+<h2 id="step1">确认发行版与架构</h2>
+<p>在终端运行以下两条只读命令。</p>
+<pre><code class="language-sh">cat /etc/os-release
+uname -m
+</code></pre>
+<p>查看发行版名称。x86_64 通常对应 x64，aarch64 对应 arm64。在<a href="https://www.clashverge.dev/install.html">官方安装页</a>选择 Linux，按发行版和架构下载。</p>
+<h2 id="step2">安装本地包</h2>
+<p>打开安装包所在文件夹的终端。以下文件名是示例，替换成实际文件名，只执行适合自己系统的一条。确认来源和包名后再授权安装。</p>
+<ul>
+<li>Ubuntu 或 Debian：<code>sudo apt install ./example.deb</code></li>
+<li>Fedora：<code>sudo dnf install ./example.rpm</code></li>
+</ul>
+<p>从应用菜单启动程序。若提示架构不匹配，回到第一步；如果提示缺依赖，先看包管理器给出的具体名称，不要强制跳过检查。</p>
+<h2 id="step3">导入与验证</h2>
+<p>在「订阅」页导入个人配置并选中。使用 Connectigo 的读者可先查<a href="registration.html">地址识别</a>。在「代理」中选择策略组和节点，再打开系统代理。用桌面浏览器发起一次新请求，查看连接记录。</p>
+<h2 id="step4">常见问题</h2>
+<p><strong>为什么浏览器正常，终端程序没变化？</strong> 不同程序读取代理设置的方式可能不同。先核对具体程序的文档，不要用一次浏览器测试推断整台电脑的行为。退出前关闭本次开启的系统代理。</p>
+<hr><a href="registration.html">延伸阅读 · 注册页还是订阅地址？ →</a></article><nav><strong>本页目录</strong><a href="#step1">1　确认发行版与架构</a><a href="#step2">2　安装本地包</a><a href="#step3">3　导入与验证</a><a href="#step4">4　常见问题</a></nav></div></main><footer>judystop　/　个人维护 · 非官方文档　　<a href="index.html">全部指南 ↑</a></footer></body></html>
