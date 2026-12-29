@@ -1,10 +1,24 @@
-# Connectigo 订阅使用与排障指南
+# Connectigo 订阅节点使用指南与网络工具
 
-先看客户端最后一次更新的结果。**导入失败、更新失败、更新成功但列表为空**，需要检查的地方各不相同。
+[打开中文文档站](https://judystop.github.io/Connectigo-nodes/) · [新手入门](https://judystop.github.io/Connectigo-nodes/#learn) · [在线计算器](https://judystop.github.io/Connectigo-nodes/#tools)
 
-[按系统查看安装与导入教程](https://judystop.github.io/Connectigo-nodes/) · [注册前先看配置要求](https://judystop.github.io/Connectigo-nodes/registration.html#start)
+由 judystop 个人维护。这里不分发节点、个人配置或客户端安装包。以下按客户端整理通用操作，使用前请核对服务方提供的格式。
 
-本指南由 judystop 个人维护，不代表 Connectigo 官方。这里不提供公共节点、个人订阅凭据或客户端下载包。
+## 选择设备
+
+| 系统 | 教程 | 第一步 |
+| --- | --- | --- |
+| Windows | [Clash Verge Rev](https://judystop.github.io/Connectigo-nodes/windows.html) | 确认 x64 或 arm64 |
+| macOS | [Clash Verge Rev](https://judystop.github.io/Connectigo-nodes/mac.html) | 确认 Apple 芯片或 Intel |
+| Android | [FlClash](https://judystop.github.io/Connectigo-nodes/android.html) | 匹配安装包架构 |
+| iOS / iPadOS | [Stash](https://judystop.github.io/Connectigo-nodes/ios.html) · [Shadowrocket](https://judystop.github.io/Connectigo-nodes/shadowrocket.html) | 区分应用与网络服务 |
+| Linux | [Clash Verge Rev](https://judystop.github.io/Connectigo-nodes/linux.html) | 核对发行版和包格式 |
+
+## 第一次使用
+
+- 还没选择服务？先看[订阅前的八项检查](https://judystop.github.io/Connectigo-nodes/choose.html)。
+- 已有 Connectigo 账号？从[首次使用指南](https://judystop.github.io/Connectigo-nodes/first-use.html)的第二步开始，无需重复注册。
+- 有网址但导入失败？用[地址辨别表](https://judystop.github.io/Connectigo-nodes/verge-url.html)检查来源。
 
 ## 按现象查找
 
