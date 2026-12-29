@@ -2,6 +2,8 @@
 
 先看客户端最后一次更新的结果。**导入失败、更新失败、更新成功但列表为空**，需要检查的地方各不相同。
 
+[按系统查看安装与导入教程](https://judystop.github.io/Connectigo-nodes/) · [注册前先看配置要求](https://judystop.github.io/Connectigo-nodes/registration.html#start)
+
 本指南由 judystop 个人维护，不代表 Connectigo 官方。这里不提供公共节点、个人订阅凭据或客户端下载包。
 
 ## 按现象查找
