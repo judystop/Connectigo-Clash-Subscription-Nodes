@@ -1,48 +1,42 @@
-# Connectigo 订阅节点使用指南与网络工具
+# 订阅节点使用指南｜Clash Verge Rev、FlClash、Stash 与 Shadowrocket
 
-[打开中文文档站](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/) · [新手入门](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/#learn) · [在线计算器](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/#tools)
+[中文教程与计算器](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/) · [选订阅前的八项核对](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/choose.html) · [按报错排查](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/update.html)
 
-由 judystop 个人维护。这里不分发节点、个人配置或客户端安装包。以下按客户端整理通用操作，使用前请核对服务方提供的格式。
+由 judystop 个人维护。客户端负责读取配置，个人订阅地址来自服务账户。本仓库不分发私人地址、节点池或安装包。
 
-## 选择设备
+## 你现在卡在哪一步？
 
-| 系统 | 教程 | 第一步 |
-| --- | --- | --- |
-| Windows | [Clash Verge Rev](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/windows.html) | 确认 x64 或 arm64 |
-| macOS | [Clash Verge Rev](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/mac.html) | 确认 Apple 芯片或 Intel |
-| Android | [FlClash](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/android.html) | 匹配安装包架构 |
-| iOS / iPadOS | [Stash](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/ios.html) · [Shadowrocket](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/shadowrocket.html) | 区分应用与网络服务 |
-| Linux | [Clash Verge Rev](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/linux.html) | 核对发行版和包格式 |
+| 现象 | 先检查 | 详细步骤 |
+|---|---|---|
+| 安装完是空白 | 有没有个人配置 | [查找配置来源](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/clash-start.html) |
+| URL 导入后出现 HTML | 是否复制了网页地址 | [辨别地址](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/verge-url.html) · [解析失败](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/yaml.html) |
+| 更新返回 401 或 403 | 记录最后成功时间和授权状态 | [错误对照表](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/update.html) |
+| 更新成功却是零节点 | 核对当前选中配置和筛选 | [检查分组](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/empty.html) |
+| 全部显示 Timeout | 对照测速和连接记录 | [分开验证三类请求](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/timeout.html) |
 
-## 第一次使用
+## 还没选择订阅服务？
 
-- 还没选择服务？先看[订阅前的八项检查](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/choose.html)。
-- 已有 Connectigo 账号？从[首次使用指南](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/first-use.html)的第二步开始，无需重复注册。
-- 有网址但导入失败？用[地址辨别表](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/verge-url.html)检查来源。
+如果你在考虑 Connectigo，先核对目标客户端、[同时在线设备数](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/devices.html)和[额度重置日](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/cycle.html)。已有账号请直接查找个人配置。
 
-## 按现象查找
+**[前往 Connectigo 注册 ↗](https://vpn006.connectigo.net/#/register?code=pbYK3FM0)**（个人返佣推广） · [首次使用指南](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/first-use.html) · [注册页和订阅地址的区别](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/registration.html)
 
-| 你看到的情况 | 先做这一步 | 详细步骤 |
-| --- | --- | --- |
-| 打开网址后要求填写邮箱和密码 | 不要把网页地址导入客户端 | [区分注册页和订阅地址](docs/registration.md) |
-| 更新提示超时或报错 | 记下错误类型和上次成功时间，保留旧配置 | [订阅更新失败](docs/update.md) |
-| 显示更新成功，但没有节点 | 清空搜索词，取消分组筛选 | [更新后列表为空](docs/empty.md) |
-| 以上步骤都试过了 | 写下预期结果和实际结果 | [反馈模板与隐私检查](docs/feedback.md) |
+## 按系统选择教程
 
-## 第一次使用
+- [Windows 11 如何用 Clash Verge Rev 导入订阅节点？](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/windows.html)
+- [macOS 安装 Clash Verge Rev 并手动导入订阅](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/mac.html)
+- [安卓 FlClash 如何添加订阅和切换节点？](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/android.html)
+- [iPhone、iPad 如何给 Stash 导入远程订阅？](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/ios.html)
+- [Ubuntu 和 Fedora 安装 Clash Verge Rev 并导入订阅](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/linux.html)
+- [Shadowrocket 小火箭怎么添加订阅链接？](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/shadowrocket.html)
 
-1. 先确认你需要的是创建账号，还是把已有服务导入客户端。已有账号通常无需再次注册。
-2. 在自己的账户内核对服务状态、支持的客户端和导入说明。找不到导入方式时，请向服务方确认，不要猜测地址。
-3. 在对应客户端完成导入后，分别检查更新时间、配置名称和列表内容。更新成功只说明这次更新操作完成，具体连接情况还需单独验证。
+## 试算流量与费用
 
-## 常见问题
+先用两次读数计算最近一周的消耗，再估算月用量。计算都在浏览器本地完成。
 
-**可以把邀请链接当成订阅吗？** 不可以。邀请链接用于注册，客户端需要的是与你的服务相对应的配置。
+- [怎么查实际用了多少流量？两次读数算差值](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/usage.html)
+- [100 GB 一个月够用吗？按视频码率估算流量](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/monthly.html)
+- [机场套餐每 GB 多少钱？算出实际使用成本](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/cost.html)
+- [剩余流量够用到下次重置吗？](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/remaining.html)
+- [Mbps 怎么换算 MB/s？文件下载时间计算器](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/download.html)
 
-**还能看到旧节点，是不是更新成功了？** 不一定。先检查最近一次成功时间，再确认看的是否为刚更新的配置。
-
-**可以把二维码发给维护者帮忙看吗？** 请勿发送。个人订阅二维码可能包含完整凭据。账号、账单和退款问题请通过服务方已核实的私密渠道处理。
-
-**[推荐机场 Connectigo](https://vpn006.connectigo.net/#/register?code=pbYK3FM0)**
-
-通过此链接注册或购买，我可能获得佣金。仅供创建账号，不能导入客户端。
+[反馈前先给截图脱敏](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/feedback.html) · [维护与推荐说明](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/about.html)
