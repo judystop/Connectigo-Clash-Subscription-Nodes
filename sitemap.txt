@@ -38,3 +38,4 @@ https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/switch.html
 https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/planner.html
 https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/compare.html
 https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/diagnosis.html
+https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/version-check.html
