@@ -12,7 +12,7 @@
 
 ## 从你的设备开始
 
-- [换手机后订阅导入失败？核对版本和验证日期](docs/version-check.md)
+- [换手机后如何迁移订阅节点？图解与验收清单](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/version-check.html) · [版本核对表](docs/version-check.md)
 - Windows 11、macOS 和 Linux 使用 Clash Verge Rev 时，先看 [Windows 安装与导入](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/windows.html)、[Mac 手动导入](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/mac.html) 或 [Ubuntu 和 Fedora 配置](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/linux.html)。
 - Android 使用 FlClash 时，按 [添加订阅与切换节点](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/android.html) 核对当前选中项。
 - iPhone 和 iPad 按应用进入 [Stash 远程订阅](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/ios.html) 或 [Shadowrocket 小火箭教程](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/shadowrocket.html)。
