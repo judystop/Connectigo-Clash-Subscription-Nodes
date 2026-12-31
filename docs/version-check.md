@@ -2,6 +2,8 @@
 
 旧手机能更新订阅，新手机却找不到教程里的按钮。先保留旧配置，把两台设备的系统、客户端全名和版本放在一起比。**找不到入口、导入时报错、导入后列表为空，分别要查不同的地方。** 先别重买套餐，也别把个人订阅地址发给别人。
 
+> 准备动手换机？先看 [安卓与 iPhone 迁移图解](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/version-check.html)，再用下表记录两台设备的差异。
+
 ## 先用一分钟判断卡在哪一步
 
 - 找不到按钮。先对照教程标题里的系统和应用全名。例如 Windows 上的 Clash Verge Rev 教程，不能用来定位 iPhone 上的 Stash 按钮。换看 [iPhone 导入步骤](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/ios.html)。
